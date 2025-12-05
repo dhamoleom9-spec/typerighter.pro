@@ -1,0 +1,686 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  height: 100%;
+  width: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  color: black;
+}
+
+section {
+  max-width: 1100px;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  padding: 1rem;
+  align-items: center;
+  align-items: center;
+  justify-content: center;
+}
+main header {
+  width: 100%;
+  height: 50px;
+}
+main header .top {
+  height: 20px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+main header .top h1 {
+  font-size: 1.2rem;
+}
+main header .bottom {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  background-color: #24375F;
+  color: white;
+  cursor: pointer;
+}
+main header .bottom a {
+  text-decoration: none;
+  color: white;
+}
+main header .bottom h3 {
+  font-weight: 400;
+}
+main header .bottom button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 1.5rem;
+  background-color: #60CC02;
+  font-size: 1.3rem;
+  color: white;
+  transition: all 0.3s;
+}
+main header .bottom button:hover {
+  transform: scale(1.1);
+}
+main header .bottom .icons img {
+  width: 2rem;
+}
+main section.first {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  padding: 2rem;
+  background: linear-gradient(#8EC8E8, blue);
+  border-radius: 5px;
+  animation: ani1 2s linear;
+  color: white;
+}
+main section.first .top {
+  width: 100%;
+  animation: ani2 2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+  justify-content: center;
+}
+main section.first .top img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: all 0.3s;
+}
+main section.first .top img:active {
+  transform: scale(1.1);
+}
+main section.first .bottom {
+  width: 100%;
+  animation: ani2 2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+  justify-content: center;
+}
+main section.first .bottom .text {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main section.first .bottom .text p {
+  line-height: 1.5rem;
+  font-size: 1.3rem;
+  width: 90%;
+}
+main section.first .bottom .button {
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  margin-top: 2rem;
+  width: 90%;
+}
+main section.first .bottom .button button {
+  padding: 1rem 2rem;
+  background-color: #489902;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+main section.first .bottom .button button a {
+  text-decoration: none;
+  color: white;
+}
+main section.first .bottom .button .blu {
+  background-color: royalblue;
+}
+main section.first .bottom .button button:hover {
+  transform: scale(1.1);
+}
+main section.second {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-top: 1rem;
+  border-radius: 5px;
+  animation: ani1 2s linear;
+  padding-top: 2rem;
+}
+main section.second .container1 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 5px;
+  animation: ani1 2s linear;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0px 0px 20px gray;
+}
+main section.second .container1 .top21 {
+  width: 100%;
+  background-color: #F3F3F3;
+  animation: ani2 2s ease-in-out;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+main section.second .container1 .top21 .topi {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0.5rem;
+  gap: 1rem;
+  justify-content: center;
+  background-color: #0062CC;
+  font-size: 1.2rem;
+  border-radius: 5px 5px 0px 0px;
+}
+main section.second .container1 .top21 .topi img {
+  width: 3rem;
+}
+main section.second .container1 .top21 img {
+  width: 90%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: all 0.3s;
+  padding: 2rem;
+}
+main section.second .container1 .top21 img:active {
+  transform: scale(1.1);
+}
+main section.second .container1 .bottom21 {
+  width: 90%;
+  animation: ani2 2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2rem;
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+main section.second .container1 .bottom21 p {
+  width: 80%;
+}
+main section.second .container1 .bottom21 button {
+  padding: 1rem 2rem;
+  background-color: #0052CC;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+main section.second .container1 .bottom21 button a {
+  text-decoration: none;
+  color: white;
+}
+main section.second .container1 .bottom21 button:hover {
+  transform: scale(1.1);
+}
+main section.second .container2 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 5px;
+  animation: ani1 2s linear;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0px 0px 20px gray;
+}
+main section.second .container2 .top22 {
+  width: 100%;
+  background-color: #F3F3F3;
+  animation: ani2 2s ease-in-out;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+main section.second .container2 .top22 .topi {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem;
+  gap: 1rem;
+  justify-content: center;
+  background-color: #0062CC;
+  font-size: 1.2rem;
+  border-radius: 5px 5px 0px 0px;
+}
+main section.second .container2 .top22 .topi img {
+  width: 3rem;
+}
+main section.second .container2 .top22 img {
+  width: 90%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: all 0.3s;
+  padding: 2rem;
+}
+main section.second .container2 .top22 img:active {
+  transform: scale(1.1);
+}
+main section.second .container2 .bottom22 {
+  width: 90%;
+  animation: ani2 2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2rem;
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+main section.second .container2 .bottom22 p {
+  width: 80%;
+}
+main section.second .container2 .bottom22 button {
+  padding: 1rem 2rem;
+  background-color: #EF7601;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+main section.second .container2 .bottom22 button a {
+  text-decoration: none;
+  color: white;
+}
+main section.second .container2 .bottom22 button:hover {
+  transform: scale(1.1);
+}
+main section.third {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  border-radius: 5px;
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  animation: ani1 2s linear;
+  align-items: center;
+  justify-content: center;
+}
+main section.third .container3 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 5px;
+  animation: ani1 2s linear;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 0px 20px gray;
+}
+main section.third .container3 .top33 {
+  width: 100%;
+  background-color: #F3F3F3;
+  animation: ani2 2s ease-in-out;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+main section.third .container3 .top33 .topi {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem;
+  gap: 1rem;
+  justify-content: center;
+  background-color: #0062CC;
+  font-size: 1.2rem;
+  border-radius: 5px 5px 0px 0px;
+}
+main section.third .container3 .top33 .topi img {
+  width: 3rem;
+}
+main section.third .container3 .top33 img {
+  width: 90%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: all 0.3s;
+  padding: 2rem;
+}
+main section.third .container3 .top33 img:active {
+  transform: scale(1.1);
+}
+main section.third .container3 .bottom33 {
+  width: 90%;
+  animation: ani2 2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2rem;
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+main section.third .container3 .bottom33 p {
+  width: 80%;
+}
+main section.third .container3 .bottom33 button {
+  padding: 1rem 2rem;
+  background-color: #0052CC;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+main section.third .container3 .bottom33 button a {
+  text-decoration: none;
+  color: white;
+}
+main section.third .container3 .bottom33 button:hover {
+  transform: scale(1.1);
+}
+main section.third .container4 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  border-radius: 5px;
+  animation: ani1 2s linear;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 0px 20px gray;
+}
+main section.third .container4 .top34 {
+  width: 100%;
+  background-color: #F3F3F3;
+  animation: ani2 2s ease-in-out;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+main section.third .container4 .top34 .topi {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem;
+  gap: 1rem;
+  justify-content: center;
+  background-color: #0062CC;
+  font-size: 1.2rem;
+  border-radius: 5px 5px 0px 0px;
+}
+main section.third .container4 .top34 .topi img {
+  width: 3rem;
+}
+main section.third .container4 .top34 img {
+  width: 90%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: all 0.3s;
+  padding: 2rem;
+}
+main section.third .container4 .top34 img:active {
+  transform: scale(1.1);
+}
+main section.third .container4 .bottom34 {
+  width: 90%;
+  animation: ani2 2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2rem;
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+main section.third .container4 .bottom34 p {
+  width: 80%;
+}
+main section.third .container4 .bottom34 button {
+  padding: 1rem 2rem;
+  background-color: #0052CC;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+main section.third .container4 .bottom34 button a {
+  text-decoration: none;
+  color: white;
+}
+main section.third .container4 .bottom34 button:hover {
+  transform: scale(1.1);
+}
+main section.forth {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 2rem;
+  gap: 2rem;
+  width: 70%;
+}
+main section.forth h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+main section.fifth {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 4rem;
+  margin-bottom: 2rem;
+  bottom: 2px solid rgb(210, 208, 208);
+  border-radius: 1rem;
+  background: linear-gradient(#8EC8E8, blue);
+}
+main section.fifth .inner {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+main section.fifth .inner .top {
+  padding: 1rem;
+  text-align: center;
+  width: 100%;
+  background-color: #F0F5FA;
+  border-radius: 1rem;
+}
+main section.fifth .inner .top .rev h1 {
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 4rem;
+  padding: 2rem;
+  background-color: #0062CC;
+  border-radius: 0.8rem 0.8rem 0px 0px;
+  text-wrap: wrap;
+}
+main section.fifth .inner .top .rev .reviewss {
+  width: 100%;
+  height: 340px;
+  padding: 1rem;
+  overflow: auto;
+}
+main section.fifth .inner .top .rev .reviewss img {
+  width: 100%;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+main section.fifth .inner .top .but {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  gap: 2rem;
+}
+main section.fifth .inner .top .but button {
+  font-size: 1rem;
+  padding: 4px 10px;
+  color: whitesmoke;
+  background-color: #0062CC;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+main section.fifth .inner .bottom {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main section.fifth .inner .bottom button {
+  padding: 1rem 7rem;
+  font-size: 1.5rem;
+  white-space: nowrap;
+  border-radius: 3rem;
+  border: none;
+  background-color: #BC5D01;
+  color: #C76ED7;
+  transition: all 0.4s;
+  cursor: pointer;
+  text-wrap: wrap;
+}
+main section.fifth .inner .bottom button a {
+  text-decoration: none;
+  color: white;
+}
+main section.fifth .inner .bottom button:hover {
+  scale: 1.1;
+  cursor: pointer;
+}
+main footer {
+  width: 100%;
+  height: 40px;
+  background-color: #444444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-wrap: wrap;
+}
+main footer h3 {
+  color: white;
+  font-weight: 300;
+  text-wrap: wrap;
+}
+main ::-webkit-scrollbar {
+  width: 0.5rem;
+}
+main ::-webkit-scrollbar-track {
+  background-color: #a9adb4;
+  border-radius: 1rem;
+}
+main ::-webkit-scrollbar-thumb {
+  background-color: #0062CC;
+  border-radius: 2rem;
+}
+
+@media (min-width: 1000px) {
+  main {
+    padding: 1rem;
+  }
+  main header {
+    height: 120px;
+  }
+  main header .top {
+    height: 30px;
+  }
+  main header .bottom {
+    height: 90px;
+  }
+  main section.first {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  main section.first .top {
+    width: 50%;
+  }
+  main section.first .bottom {
+    width: 50%;
+  }
+  main section.second {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  main section.second .container1 {
+    flex-direction: column;
+    width: 50%;
+  }
+  main section.second .container2 {
+    flex-direction: column;
+    width: 50%;
+  }
+  main section.third {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  main section.third .container3 {
+    flex-direction: column;
+    width: 50%;
+  }
+  main section.third .container4 {
+    flex-direction: column;
+    width: 50%;
+  }
+}
+@keyframes ani1 {
+  from {
+    opacity: 0;
+    scale: 85%;
+  }
+  to {
+    opacity: 1;
+    scale: 100%;
+  }
+}
+@keyframes ani2 {
+  from {
+    opacity: 0;
+    scale: 50%;
+  }
+  to {
+    opacity: 1;
+    scale: 100%;
+  }
+}/*# sourceMappingURL=style.css.map */
